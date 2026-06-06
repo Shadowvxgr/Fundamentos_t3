@@ -1,0 +1,6 @@
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\bin\Debug\Funcionamiento.dll
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\bin\Debug\Funcionamiento.pdb
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\obj\Debug\Funcionamiento.csproj.AssemblyReference.cache
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\obj\Debug\Funcionamiento.csproj.CoreCompileInputs.cache
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\obj\Debug\Funcionamiento.dll
+C:\Users\jhord\Desktop\Programacion\Funcionamiento\Funcionamiento\obj\Debug\Funcionamiento.pdb

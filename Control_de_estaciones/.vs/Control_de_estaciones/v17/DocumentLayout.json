@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jhord\\Desktop\\Programacion\\Control_de_estaciones\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B1007F58-A76C-41A2-8965-5A935F0A3239}|Control_de_estaciones\\Control_de_estaciones.csproj|c:\\users\\jhord\\desktop\\programacion\\control_de_estaciones\\control_de_estaciones\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1007F58-A76C-41A2-8965-5A935F0A3239}|Control_de_estaciones\\Control_de_estaciones.csproj|solutionrelative:control_de_estaciones\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\jhord\\Desktop\\Programacion\\Control_de_estaciones\\Control_de_estaciones\\Class1.cs",
+              "RelativeDocumentMoniker": "Control_de_estaciones\\Class1.cs",
+              "ToolTip": "C:\\Users\\jhord\\Desktop\\Programacion\\Control_de_estaciones\\Control_de_estaciones\\Class1.cs",
+              "RelativeToolTip": "Control_de_estaciones\\Class1.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAQwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-06T13:54:24.036Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

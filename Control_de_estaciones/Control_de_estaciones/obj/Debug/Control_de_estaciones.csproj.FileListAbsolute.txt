@@ -1,0 +1,6 @@
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\bin\Debug\Control_de_estaciones.dll
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\bin\Debug\Control_de_estaciones.pdb
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\obj\Debug\Control_de_estaciones.csproj.AssemblyReference.cache
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\obj\Debug\Control_de_estaciones.csproj.CoreCompileInputs.cache
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\obj\Debug\Control_de_estaciones.dll
+C:\Users\jhord\Desktop\Programacion\Control_de_estaciones\Control_de_estaciones\obj\Debug\Control_de_estaciones.pdb

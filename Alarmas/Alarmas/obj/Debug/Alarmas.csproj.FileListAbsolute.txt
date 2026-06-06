@@ -1,0 +1,6 @@
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\bin\Debug\Alarmas.dll
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\bin\Debug\Alarmas.pdb
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\obj\Debug\Alarmas.csproj.AssemblyReference.cache
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\obj\Debug\Alarmas.csproj.CoreCompileInputs.cache
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\obj\Debug\Alarmas.dll
+C:\Users\jhord\Desktop\Programacion\Alarmas\Alarmas\obj\Debug\Alarmas.pdb
